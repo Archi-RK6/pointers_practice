@@ -18,5 +18,7 @@ int main() {
         count++;
         p_str++;
     }
-    printf("%d", count);
+    printf("Number of characters in string = %d", count);
+
+    return 0;
 }
